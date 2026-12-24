@@ -39,7 +39,7 @@ for (const file of await listMd(path.join(root, 'content', 'articles'))) {
   const date = String(data.date || '').slice(0, 10);
   articles.push({
     title: String(data.title || '无标题'),
-    summary: String(data.summary || ''),
+    summary: String(data.summary || '').replace(/\s*\n+\s*/g, ' ').trim(),
     category: String(data.category || '未分类'),
     date,
     slug: finalSlug,
