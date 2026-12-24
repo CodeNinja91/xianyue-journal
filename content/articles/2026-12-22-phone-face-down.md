@@ -1,7 +1,7 @@
 ---
 title: 梨园滚木美食节隆重开幕
 slug: phone-face-down
-date: 2026-12-22
+date: 2026-12-24
 category: 生活
 summary: 梨园于近期开展在体育馆附近（北门菜鸟驿站旁）开展了美食节活动，并通过拉的美反应和插插比效应在活动意义层面成功制造并观察到了滚木。
 draft: false
